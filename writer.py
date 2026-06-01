@@ -20,6 +20,9 @@ def generate_script(news_articles):
     
     Format your response EXACTLY as a JSON object with this structure:
     {{
+        "youtube_title": "A catchy, click-optimized title for the entire video (max 60 characters).",
+        "youtube_description": "A full description summarizing the news covered in this video.",
+        "youtube_tags": ["AI", "Tech News", "OpenAI"],
         "scenes": [
             {{
                 "spoken_text": "The voiceover text to be read aloud for this scene. MUST mention the company/entity name.",
