@@ -17,6 +17,10 @@ assets/
 final_ai_news.mp4
 final_video.mp4
 
+# API Credentials
+client_secrets.json
+token.json
+
 # OS generated files
 .DS_Store
 .DS_Store?
